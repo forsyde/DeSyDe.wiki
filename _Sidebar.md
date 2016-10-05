@@ -1,5 +1,5 @@
 # [Home page](https://github.com/forsyde/DeSyDe/wiki)
-[Required packages](https://github.com/forsyde/DeSyDe/wiki/Required-packages)
+[Required packages](https://github.com/forsyde/DeSyDe/wiki/Installation)
 
 [Configurations](https://github.com/forsyde/DeSyDe/wiki/Configuration)
 
