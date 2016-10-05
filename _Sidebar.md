@@ -2,6 +2,6 @@
 
 [Configurations](https://github.com/forsyde/DeSyDe/wiki/Configuration)
 
-[Input files](https://github.com/forsyde/DeSyDe/wiki/Input)
+[Input files](https://github.com/forsyde/DeSyDe/wiki/Input-files)
 
 [Running the tool](https://github.com/forsyde/DeSyDe/wiki/Running)
